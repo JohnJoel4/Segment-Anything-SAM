@@ -1,3 +1,13 @@
+---
+title: Segment Anything (SAM)
+emoji: ✂️
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 # Segment Anything (SAM)
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Segment-Anything-SAM/blob/main/notebooks/experiment.ipynb)
