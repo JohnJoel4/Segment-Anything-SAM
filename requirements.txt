@@ -1,0 +1,5 @@
+torch
+transformers>=4.44,<5
+gradio>=4.44,<6
+pillow
+numpy
