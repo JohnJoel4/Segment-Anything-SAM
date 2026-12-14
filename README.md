@@ -1,6 +1,6 @@
 # Segment Anything (SAM)
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Segment-Anything-SAM/blob/main/notebooks/experiment.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Segment-Anything-SAM/blob/main/notebooks/SegmentAnything_Experiment.ipynb)
 
 ## Overview
 
@@ -9,7 +9,7 @@ Produces object masks from a user-provided point prompt, demonstrating promptabl
 - **Task:** Promptable image segmentation
 - **Pretrained checkpoint:** `facebook/sam-vit-base`
 - **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
-- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Segment-Anything-SAM/blob/main/notebooks/experiment.ipynb)
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Segment-Anything-SAM/blob/main/notebooks/SegmentAnything_Experiment.ipynb)
 
 ## Run the experiment
 
